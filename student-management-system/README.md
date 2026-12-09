@@ -1,40 +1,97 @@
 # Student Management System
 
-A starter full-stack CRUD application using React (Vite), Node.js, Express and MySQL.
+A full-stack web application developed to manage student records efficiently. The application allows users to add, view, update, delete, and search student information through a clean and responsive interface.
 
-## Requirements
-- Node.js 18+
-- MySQL Server
+## Live Demo
 
-## 1. Database
-Run `backend/database.sql` in MySQL Workbench or the MySQL command line.
+- **Frontend:** https://week4-student-management-system.vercel.app/.
+- **Backend API:** https://week4-student-management-system.onrender.com/api/students
 
-## 2. Backend
-```bash
-cd backend
-npm install
-```
-Copy `.env.example` to `.env` and update your MySQL credentials.
-```bash
-npm run dev
-```
-Backend runs at http://localhost:5000.
+## Technologies Used
 
-## 3. Frontend
-Open a second terminal:
-```bash
-cd frontend
-npm install
-npm run dev
-```
-Open the Vite URL shown in the terminal (usually http://localhost:5173).
+**Frontend**
+- React.js
+- Vite
+- CSS
+
+**Backend**
+- Node.js
+- Express.js
+- REST API
+
+**Database**
+- MySQL
+
+**Deployment & Tools**
+- Vercel
+- Render
+- Railway
+- Git and GitHub
+- Postman
+- MySQL Workbench
 
 ## Features
-- View students
-- Add students
-- Edit students
-- Delete students
-- Search by name or roll number
 
-## Important
-This is a starter template. Configure your own database credentials, test all features, and add your own project details before submitting to GitHub.
+- Add new student records.
+- View all student records.
+- Update existing student details.
+- Delete student records.
+- Search students by name or roll number.
+- Store student information in a MySQL database.
+- Connect frontend and backend through REST APIs.
+
+## Student Information
+
+Each student record contains:
+
+- Student ID
+- Student Name
+- Roll Number
+- Department
+- Email Address
+
+## Project Structure
+
+```text
+student-management-system/
+├── backend/
+│   ├── db.js
+│   ├── server.js
+│   ├── database.sql
+│   └── package.json
+│
+└── frontend/
+    ├── src/
+    │   ├── App.jsx
+    │   ├── App.css
+    │   └── main.jsx
+    ├── index.html
+    └── package.json
+```
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/students | View students |
+| POST | /api/students | Add student |
+| PUT | /api/students/:id | Update student |
+| DELETE | /api/students/:id | Delete student |
+
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Building full-stack applications.
+- Developing REST APIs using Express.js.
+- Connecting Node.js with MySQL.
+- Performing CRUD operations.
+- Testing APIs using Postman.
+- Deploying frontend and backend applications.
+
+## Author
+
+**Kamyasre**
+
+Computer Science and Engineering Student
+
